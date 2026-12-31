@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "author": "GasGuard",
+  "editor": "wokwi",
+  "parts": [
+    {"type":"wokwi-esp32-devkit-v1","id":"esp","top":0,"left":0,"attrs":{}},
+    {"type":"wokwi-gas-sensor","id":"gas","top":0,"left":-220,"attrs":{}},
+    {"type":"wokwi-buzzer","id":"bz","top":-80,"left":180,"attrs":{}},
+    {"type":"wokwi-led","id":"r","top":40,"left":180,"attrs":{"color":"red"}},
+    {"type":"wokwi-led","id":"g","top":40,"left":230,"attrs":{"color":"green"}},
+    {"type":"wokwi-servo","id":"sv","top":130,"left":180,"attrs":{}},
+    {"type":"wokwi-pushbutton","id":"btn","top":160,"left":-200,"attrs":{"color":"blue"}}
+  ],
+  "connections": [
+    ["gas:VCC","esp:VIN","green",[]],["gas:GND","esp:GND.1","green",[]],
+    ["gas:AOUT","esp:D34","green",[]],["bz:2","esp:D25","green",[]],
+    ["bz:1","esp:GND.1","green",[]],["r:A","esp:D26","green",[]],
+    ["r:C","esp:GND.1","green",[]],["g:A","esp:D27","green",[]],
+    ["g:C","esp:GND.1","green",[]],["sv:PWM","esp:D18","green",[]],
+    ["sv:V+","esp:VIN","green",[]],["sv:GND","esp:GND.1","green",[]],
+    ["btn:1.l","esp:D4","green",[]],["btn:2.l","esp:GND.1","green",[]],
+    ["esp:TX0","$serialMonitor:RX","green",[]],["esp:RX0","$serialMonitor:TX","green",[]]
+  ],
+  "dependencies": {}
+}
