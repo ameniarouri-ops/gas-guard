@@ -1,5 +1,7 @@
 # GasGuard
 
+[![CI](https://github.com/ameniarouri-ops/gas-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/ameniarouri-ops/gas-guard/actions/workflows/ci.yml)
+
 GasGuard is an educational gas-leak monitoring prototype built around an ESP32, an analog gas sensor, local alarm outputs, MQTT telemetry and a FastAPI/SQLite dashboard.
 
 > SAFETY: This is not a certified gas detector or safety controller. Do not connect it to a real gas shutoff system, rely on it to protect people or property, or test it using combustible gas. Use certified detectors and professionally designed equipment for real installations.
